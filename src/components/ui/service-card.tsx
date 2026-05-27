@@ -11,12 +11,7 @@ interface ServiceCardProps {
   href?: string;
 }
 
-export function ServiceCard({
-  name,
-  spec,
-  image,
-  href = "#",
-}: ServiceCardProps) {
+export function ServiceCard({ name, spec, image, href = "#" }: ServiceCardProps) {
   return (
     <article className="group bg-canvas">
       {/* 16:10 photo with 3D overlay */}

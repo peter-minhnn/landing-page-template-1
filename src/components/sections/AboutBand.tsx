@@ -3,8 +3,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 
-const ABOUT_IMAGE =
-  "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80";
+const ABOUT_IMAGE = "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80";
 
 export function AboutBand() {
   return (
@@ -26,19 +25,15 @@ export function AboutBand() {
         {/* Text — right column */}
         <div className="flex items-center px-6 lg:px-20 py-xxl lg:py-section">
           <div>
-            <h2 className="text-display-md lg:text-display-lg text-on-dark mb-6">
-              MORE GENIE.
-            </h2>
-            <p className="text-body-md text-body-strong mb-6 max-w-[520px]">
-              We are a team of 250+ engineers, architects, and delivery
-              managers. Our work spans fintech, logistics, health tech, and
-              enterprise SaaS — each project built with the same precision
-              engineering that defines German software craftsmanship.
+            <h2 className="text-display-md lg:text-display-lg text-on-dark mb-6">MORE GENIE.</h2>
+            <p className="text-body-md text-body-strong mb-6 max-w-130">
+              We are a team of 250+ engineers, architects, and delivery managers. Our work spans
+              fintech, logistics, health tech, and enterprise SaaS — each project built with the
+              same precision engineering that defines German software craftsmanship.
             </p>
-            <p className="text-body-md text-body mb-8 max-w-[520px]">
-              Founded in 2011, we have delivered over 400 projects across 18
-              countries. Our retention rate is 97%. Our clients stay because we
-              ship what we promise.
+            <p className="text-body-md text-body mb-8 max-w-130">
+              Founded in 2011, we have delivered over 400 projects across 18 countries. Our
+              retention rate is 97%. Our clients stay because we ship what we promise.
             </p>
             <Button variant="primary">About the Company</Button>
           </div>

@@ -1,0 +1,10 @@
+.next
+out
+build
+coverage
+node_modules
+.agents
+.claude
+.mp-sentinel-cache
+pnpm-lock.yaml
+package-lock.json

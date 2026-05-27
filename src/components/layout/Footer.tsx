@@ -49,20 +49,18 @@ const footerColumns = [
 export function Footer() {
   return (
     <footer className="bg-canvas pt-16 pb-8 px-6 lg:px-12">
-      <div className="mx-auto max-w-[1440px] mb-12">
+      <div className="mx-auto max-w-360 mb-12">
         <BrandLogo />
       </div>
 
       <MStripeDivider className="mb-16" />
 
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-360">
         {/* 4-column grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
           {footerColumns.map((col) => (
             <div key={col.title}>
-              <h4 className="text-label-uppercase text-on-dark mb-4">
-                {col.title}
-              </h4>
+              <h4 className="text-label-uppercase text-on-dark mb-4">{col.title}</h4>
               <ul className="flex flex-col gap-3">
                 {col.links.map((link) => (
                   <li key={link.label}>
@@ -82,8 +80,7 @@ export function Footer() {
         {/* Legal bottom row */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pt-8 border-t border-hairline">
           <p className="text-caption">
-            &copy; {new Date().getFullYear()} Genie Solution GmbH. All rights
-            reserved.
+            &copy; {new Date().getFullYear()} Genie Solution GmbH. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link href="#" className="text-caption hover:text-on-dark transition-colors">

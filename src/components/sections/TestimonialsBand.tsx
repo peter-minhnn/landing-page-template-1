@@ -21,7 +21,7 @@ const clients = [
 export function TestimonialsBand() {
   return (
     <section className="bg-canvas pt-section pb-section px-6 lg:px-12">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-360">
         <h2 className="text-display-md lg:text-display-lg text-on-dark mb-16">What Clients Say</h2>
 
         {/* Quote */}
@@ -30,27 +30,21 @@ export function TestimonialsBand() {
             &ldquo;{testimonial.quote}&rdquo;
           </p>
           <footer>
-            <p className="text-label-uppercase text-on-dark">
-              {testimonial.author}
-            </p>
+            <p className="text-label-uppercase text-on-dark">{testimonial.author}</p>
             <p className="text-body-sm text-muted">{testimonial.role}</p>
           </footer>
         </blockquote>
 
         {/* Client logo wall — monochrome text treatment */}
         <div className="border-t border-hairline pt-16">
-          <p className="text-label-uppercase text-muted mb-8">
-            Trusted by Industry Leaders
-          </p>
+          <p className="text-label-uppercase text-muted mb-8">Trusted by Industry Leaders</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
             {clients.map((client) => (
               <div
                 key={client}
                 className="flex items-center justify-center h-20 border border-hairline px-6"
               >
-                <span className="text-body-sm text-muted tracking-widest uppercase">
-                  {client}
-                </span>
+                <span className="text-body-sm text-muted tracking-widest uppercase">{client}</span>
               </div>
             ))}
           </div>

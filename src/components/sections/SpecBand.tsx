@@ -13,14 +13,13 @@ const specs = [
 export function SpecBand() {
   return (
     <AnimatedSection className="bg-canvas pt-section pb-section px-6 lg:px-12">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-360">
         <AnimatedItem>
           <h2 className="text-display-md lg:text-display-lg text-on-dark mb-4">By the Numbers</h2>
         </AnimatedItem>
         <AnimatedItem>
-          <p className="text-body-md text-body mb-16 max-w-[600px]">
-            Engineering at scale. A track record built across industries and
-            continents.
+          <p className="text-body-md text-body mb-16 max-w-150">
+            Engineering at scale. A track record built across industries and continents.
           </p>
         </AnimatedItem>
 

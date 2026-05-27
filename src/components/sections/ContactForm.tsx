@@ -14,15 +14,13 @@ export function ContactForm() {
 
   return (
     <section className="bg-canvas pt-section pb-section px-6 lg:px-12">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-360">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           <div>
-            <h2 className="text-display-md lg:text-display-lg text-on-dark mb-4">
-              Get in Touch
-            </h2>
+            <h2 className="text-display-md lg:text-display-lg text-on-dark mb-4">Get in Touch</h2>
             <p className="text-body-md text-body max-w-[480px]">
-              Tell us about your project. We&apos;ll respond within 24 hours with
-              a technical assessment and ballpark timeline.
+              Tell us about your project. We&apos;ll respond within 24 hours with a technical
+              assessment and ballpark timeline.
             </p>
           </div>
 
@@ -39,10 +37,7 @@ export function ContactForm() {
                 <TextInput placeholder="Company" required />
               </div>
               <TextInput placeholder="Email" type="email" required />
-              <TextInput
-                placeholder="Project Type"
-                list="project-types"
-              />
+              <TextInput placeholder="Project Type" list="project-types" />
               <datalist id="project-types">
                 <option value="Custom Software" />
                 <option value="Cloud & DevOps" />

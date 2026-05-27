@@ -4,8 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
-const CTA_IMAGE =
-  "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=1920&q=80";
+const CTA_IMAGE = "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=1920&q=80";
 
 export function CTABand() {
   return (

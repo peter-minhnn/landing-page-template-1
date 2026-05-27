@@ -43,24 +43,9 @@ function TricolorLights() {
 
   return (
     <group ref={groupRef}>
-      <pointLight
-        position={[3, 1.5, 2]}
-        intensity={45}
-        color="#0066b1"
-        distance={6}
-      />
-      <pointLight
-        position={[-2.5, -0.5, -2]}
-        intensity={45}
-        color="#1c69d4"
-        distance={6}
-      />
-      <pointLight
-        position={[0.5, -2.5, 1.5]}
-        intensity={45}
-        color="#e22718"
-        distance={6}
-      />
+      <pointLight position={[3, 1.5, 2]} intensity={45} color="#0066b1" distance={6} />
+      <pointLight position={[-2.5, -0.5, -2]} intensity={45} color="#1c69d4" distance={6} />
+      <pointLight position={[0.5, -2.5, 1.5]} intensity={45} color="#e22718" distance={6} />
     </group>
   );
 }
@@ -74,11 +59,7 @@ export default function HeroScene() {
       <TorusKnot />
       <TricolorLights />
       <EffectComposer>
-        <Bloom
-          intensity={0.28}
-          luminanceThreshold={0.3}
-          luminanceSmoothing={0.9}
-        />
+        <Bloom intensity={0.28} luminanceThreshold={0.3} luminanceSmoothing={0.9} />
       </EffectComposer>
     </Canvas>
   );

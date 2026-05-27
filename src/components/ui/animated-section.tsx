@@ -29,11 +29,7 @@ interface AnimatedSectionProps {
   as?: keyof typeof motion;
 }
 
-export function AnimatedSection({
-  children,
-  className,
-  as = "section",
-}: AnimatedSectionProps) {
+export function AnimatedSection({ children, className, as = "section" }: AnimatedSectionProps) {
   const MotionTag = motion[as] as typeof motion.section;
 
   return (
@@ -49,13 +45,7 @@ export function AnimatedSection({
   );
 }
 
-export function AnimatedItem({
-  children,
-  className,
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
+export function AnimatedItem({ children, className }: { children: ReactNode; className?: string }) {
   return (
     <motion.div variants={itemVariants} className={className}>
       {children}

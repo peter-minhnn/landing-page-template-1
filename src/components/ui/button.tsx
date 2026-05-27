@@ -12,7 +12,8 @@ const buttonVariants = cva(
         outline:
           "border-2 border-on-dark text-on-dark h-12 px-8 text-button hover:bg-on-dark hover:text-canvas transition-colors duration-200",
         icon: "size-12 rounded-full bg-surface-card text-on-dark border-0 [&_svg]:size-5 hover:bg-surface-elevated transition-colors duration-200",
-        ghost: "text-on-dark hover:bg-surface-card h-12 px-6 text-button transition-colors duration-200",
+        ghost:
+          "text-on-dark hover:bg-surface-card h-12 px-6 text-button transition-colors duration-200",
       },
       size: {
         default: "h-12 px-8 text-[14px]",
@@ -29,8 +30,7 @@ const buttonVariants = cva(
 );
 
 interface ButtonProps
-  extends ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {}
+  extends ButtonHTMLAttributes<HTMLButtonElement>, VariantProps<typeof buttonVariants> {}
 
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant, size, ...props }, ref) => {

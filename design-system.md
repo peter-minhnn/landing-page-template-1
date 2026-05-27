@@ -155,7 +155,7 @@ Page structure:
 Default section wrapper:
 
 - `bg-canvas pt-section pb-section px-6 lg:px-12`
-- Inner container: `mx-auto max-w-[1440px]`
+- Inner container: `mx-auto max-w-360`
 
 ## Brand System
 
@@ -187,7 +187,7 @@ File: `src/components/layout/MStripeDivider.tsx`
 - Fixed header: `fixed top-0 left-0 right-0 z-50 h-16`.
 - Background: `bg-canvas`.
 - Border: `border-b border-hairline`.
-- Inner nav: `mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 lg:px-12`.
+- Inner nav: `mx-auto flex h-full max-w-360 items-center justify-between px-6 lg:px-12`.
 - Brand left.
 - Desktop links centered with `absolute left-1/2 -translate-x-1/2`.
 - Desktop links:
@@ -333,10 +333,10 @@ Aspect ratios:
 - Do not use a solid left-side scrim; preserve the hero photo under the headline.
 - Headline/copy wrapper may use text shadow for readability.
 - 3D overlay: constrained to the right, hidden on mobile, never full-screen over content.
-- Content: `relative z-10 max-w-[1440px] mx-auto w-full px-6 lg:px-12 py-xxl`.
-- Copy width: `max-w-[700px]`.
+- Content: `relative z-10 max-w-360 mx-auto w-full px-6 lg:px-12 py-xxl`.
+- Copy width: `max-w-175`.
 - H1: `ENGINEERED SOFTWARE. DELIVERED.`, responsive `text-display-md md:text-display-lg lg:text-display-xl`.
-- Body: `text-body-md text-body-strong mb-10 font-light max-w-[520px]`.
+- Body: `text-body-md text-body-strong mb-10 font-light max-w-130`.
 - CTAs: primary `Start Your Build`, outline `Explore Services`, stacked mobile and row from `sm`.
 
 ### ServicesGrid
@@ -507,7 +507,7 @@ Aspect ratios:
 ### Footer
 
 - `bg-canvas pt-16 pb-8 px-6 lg:px-12`.
-- Top logo container: `mx-auto max-w-[1440px] mb-12`.
+- Top logo container: `mx-auto max-w-360 mb-12`.
 - MStripeDivider: `mb-16`.
 - Link grid: `grid grid-cols-2 md:grid-cols-4 gap-8 mb-16`.
 - Columns:

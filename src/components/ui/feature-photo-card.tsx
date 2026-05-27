@@ -7,12 +7,7 @@ interface FeaturePhotoCardProps {
   image: string;
 }
 
-export function FeaturePhotoCard({
-  category,
-  title,
-  excerpt,
-  image,
-}: FeaturePhotoCardProps) {
+export function FeaturePhotoCard({ category, title, excerpt, image }: FeaturePhotoCardProps) {
   return (
     <article className="group bg-surface-card">
       {/* 16:9 photo */}

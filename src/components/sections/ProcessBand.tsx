@@ -33,21 +33,18 @@ const steps = [
 export function ProcessBand() {
   return (
     <section className="bg-canvas pt-section pb-section px-6 lg:px-12">
-      <div className="mx-auto max-w-[1440px]">
+      <div className="mx-auto max-w-360">
         <MStripeDivider className="mb-xxl" />
 
         <h2 className="text-display-md lg:text-display-lg text-on-dark mb-4">How We Work</h2>
-        <p className="text-body-md text-body mb-16 max-w-[600px]">
+        <p className="text-body-md text-body mb-16 max-w-150">
           A battle-tested process refined across 400+ projects.
         </p>
 
         {/* Horizontal scroll on mobile, grid on desktop */}
         <div className="flex gap-6 overflow-x-auto pb-4 -mx-6 px-6 md:grid md:grid-cols-5 md:overflow-visible md:mx-0 md:px-0 snap-x">
           {steps.map((s) => (
-            <div
-              key={s.step}
-              className="min-w-[260px] md:min-w-0 bg-surface-card p-8 snap-start"
-            >
+            <div key={s.step} className="min-w-[260px] md:min-w-0 bg-surface-card p-8 snap-start">
               <p className="text-display-md text-muted mb-4">{s.step}</p>
               <h3 className="text-title-lg text-on-dark mb-3">{s.title}</h3>
               <p className="text-body-sm text-body">{s.body}</p>

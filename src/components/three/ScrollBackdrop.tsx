@@ -40,18 +40,14 @@ function ParticleField() {
 
   useEffect(() => {
     const onScroll = () => {
-      const maxScroll =
-        document.documentElement.scrollHeight - window.innerHeight;
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
       scrollProgress.current = maxScroll > 0 ? window.scrollY / maxScroll : 0;
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const positionArray = useMemo(
-    () => new Float32Array(initialPositions),
-    [],
-  );
+  const positionArray = useMemo(() => new Float32Array(initialPositions), []);
 
   useFrame(() => {
     const p = scrollProgress.current;
@@ -99,10 +95,7 @@ function ParticleField() {
   return (
     <points ref={pointsRef}>
       <bufferGeometry>
-        <bufferAttribute
-          attach="attributes-position"
-          args={[positionArray, 3]}
-        />
+        <bufferAttribute attach="attributes-position" args={[positionArray, 3]} />
       </bufferGeometry>
       <pointsMaterial
         size={0.04}

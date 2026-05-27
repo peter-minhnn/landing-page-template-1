@@ -21,7 +21,7 @@ export function TopNav() {
   return (
     <>
       <header className="fixed top-0 left-0 right-0 z-50 h-16 bg-canvas border-b border-hairline">
-        <nav className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 lg:px-12">
+        <nav className="mx-auto flex h-full max-w-360 items-center justify-between px-6 lg:px-12">
           {/* Logo / Wordmark */}
           <Link href="/" className="flex items-center gap-3 group">
             <BrandLogo />
@@ -83,11 +83,7 @@ export function TopNav() {
         </div>
 
         <div className="flex items-center justify-between px-6 h-16 border-b border-hairline">
-          <Link
-            href="/"
-            className="flex items-center gap-3"
-            onClick={() => setMenuOpen(false)}
-          >
+          <Link href="/" className="flex items-center gap-3" onClick={() => setMenuOpen(false)}>
             <BrandLogo className="h-6" />
           </Link>
           <button

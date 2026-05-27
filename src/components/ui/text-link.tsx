@@ -1,13 +1,7 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
-export function TextLink({
-  href,
-  children,
-}: {
-  href: string;
-  children: string;
-}) {
+export function TextLink({ href, children }: { href: string; children: string }) {
   return (
     <Link
       href={href}

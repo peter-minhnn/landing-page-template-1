@@ -1010,7 +1010,7 @@
         {
           "line": 52,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px] mb-12\">",
+          "text": "<div className=\"mx-auto max-w-360 mb-12\">",
           "nearestSymbol": "Footer",
           "nearestSymbolType": "function"
         },
@@ -1038,7 +1038,7 @@
         {
           "line": 58,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "Footer",
           "nearestSymbolType": "function"
         },
@@ -1772,7 +1772,7 @@
         {
           "line": 24,
           "column": 8,
-          "text": "<nav className=\"mx-auto flex h-full max-w-[1440px] items-center justify-between px-6 lg:px-12\">",
+          "text": "<nav className=\"mx-auto flex h-full max-w-360 items-center justify-between px-6 lg:px-12\">",
           "nearestSymbol": "TopNav",
           "nearestSymbolType": "function"
         },
@@ -2643,7 +2643,7 @@
         {
           "line": 32,
           "column": 12,
-          "text": "<p className=\"text-body-md text-body-strong mb-6 max-w-[520px]\">",
+          "text": "<p className=\"text-body-md text-body-strong mb-6 max-w-130\">",
           "nearestSymbol": "AboutBand",
           "nearestSymbolType": "function"
         },
@@ -2685,7 +2685,7 @@
         {
           "line": 38,
           "column": 12,
-          "text": "<p className=\"text-body-md text-body mb-8 max-w-[520px]\">",
+          "text": "<p className=\"text-body-md text-body mb-8 max-w-130\">",
           "nearestSymbol": "AboutBand",
           "nearestSymbolType": "function"
         },
@@ -3277,7 +3277,7 @@
         {
           "line": 36,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "CasesBand",
           "nearestSymbolType": "function"
         },
@@ -3291,7 +3291,7 @@
         {
           "line": 38,
           "column": 8,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "CasesBand",
           "nearestSymbolType": "function"
         },
@@ -3509,7 +3509,7 @@
         {
           "line": 17,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "ContactForm",
           "nearestSymbolType": "function"
         },
@@ -4081,14 +4081,14 @@
         {
           "line": 35,
           "column": 6,
-          "text": "<div className=\"relative z-10 max-w-[1440px] mx-auto w-full px-6 lg:px-12 py-xxl\">",
+          "text": "<div className=\"relative z-10 max-w-360 mx-auto w-full px-6 lg:px-12 py-xxl\">",
           "nearestSymbol": "HeroBand",
           "nearestSymbolType": "function"
         },
         {
           "line": 36,
           "column": 8,
-          "text": "<div className=\"max-w-[700px] [text-shadow:0_2px_18px_rgba(0,0,0,0.85)]\">",
+          "text": "<div className=\"max-w-175 [text-shadow:0_2px_18px_rgba(0,0,0,0.85)]\">",
           "nearestSymbol": "HeroBand",
           "nearestSymbolType": "function"
         },
@@ -4130,7 +4130,7 @@
         {
           "line": 42,
           "column": 10,
-          "text": "<p className=\"text-body-md text-body-strong mb-10 font-light max-w-[520px]\">",
+          "text": "<p className=\"text-body-md text-body-strong mb-10 font-light max-w-130\">",
           "nearestSymbol": "HeroBand",
           "nearestSymbolType": "function"
         },
@@ -4397,7 +4397,7 @@
         {
           "line": 36,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "ProcessBand",
           "nearestSymbolType": "function"
         },
@@ -4418,7 +4418,7 @@
         {
           "line": 40,
           "column": 8,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "ProcessBand",
           "nearestSymbolType": "function"
         },
@@ -4766,7 +4766,7 @@
         {
           "line": 55,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "ServicesGrid",
           "nearestSymbolType": "function"
         },
@@ -4808,7 +4808,7 @@
         {
           "line": 62,
           "column": 10,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "ServicesGrid",
           "nearestSymbolType": "function"
         },
@@ -5009,7 +5009,7 @@
         {
           "line": 16,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "SpecBand",
           "nearestSymbolType": "function"
         },
@@ -5044,7 +5044,7 @@
         {
           "line": 21,
           "column": 10,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "SpecBand",
           "nearestSymbolType": "function"
         },
@@ -5303,7 +5303,7 @@
         {
           "line": 36,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "TeamBand",
           "nearestSymbolType": "function"
         },
@@ -5324,7 +5324,7 @@
         {
           "line": 40,
           "column": 8,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "TeamBand",
           "nearestSymbolType": "function"
         },
@@ -5741,7 +5741,7 @@
         {
           "line": 65,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "TechStackBand",
           "nearestSymbolType": "function"
         },
@@ -5769,7 +5769,7 @@
         {
           "line": 69,
           "column": 8,
-          "text": "<p className=\"text-body-md text-body mb-16 max-w-[600px]\">",
+          "text": "<p className=\"text-body-md text-body mb-16 max-w-150\">",
           "nearestSymbol": "TechStackBand",
           "nearestSymbolType": "function"
         },
@@ -5972,7 +5972,7 @@
         {
           "line": 24,
           "column": 6,
-          "text": "<div className=\"mx-auto max-w-[1440px]\">",
+          "text": "<div className=\"mx-auto max-w-360\">",
           "nearestSymbol": "TestimonialsBand",
           "nearestSymbolType": "function"
         },
